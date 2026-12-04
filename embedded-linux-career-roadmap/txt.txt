@@ -14,3 +14,15 @@ Rank	Job	Remote location	Why I’d target it
 If you only send three applications this week, I’d choose Canonical Associate Linux Support, Storyteller QA, and 5CA if gaming support interests you. If you want all three applications to move you toward Linux engineering, swap 5CA for Canonical Junior Linux Kernel Engineer.
 
 For the support applications, move PayPal/Transcom above the projects and give one concrete example of how you investigated and resolved a case. For the kernel and devices applications, keep Projects near the top and lead with the ADS1115 driver. Canonical’s forms explicitly require applicants to use their own words.
+
+Company	What makes it similar	Hiring and remote status
+9elements Cyber Security, Germany	Coreboot, OpenBMC, LinuxBoot, TPM and firmware validation. The closest technical match to 3mdeb.	Their careers page welcomes direct inquiries. I couldn’t verify a current junior firmware opening. 9elements Cyber Security
+Pengutronix, Germany	Linux BSP integration, Yocto, Buildroot, Barebox and U-Boot.	Lists a BSP integration role with a remote option. Tunisia eligibility is unconfirmed. Jobs – BSP-Integration
+NSG, Poland	Small-team-style product engineering across PCB design, firmware, embedded Linux and production.	Lists Embedded Linux Developer and Embedded Developer Intern in Gdańsk. Ask about a Tunisia-based contract before applying. Gdańsk, Poland
+Embevity, Poland	Embedded C/C++, RTOS, Linux drivers, Yocto and hardware debugging. A good match for your STM32 and board-level work.	The company directs candidates to local job portals. I couldn’t verify a current opening that accepts applicants from Tunisia. Embevity
+VOLK Consulting	Board design, bare-metal firmware, RTOS, Yocto and device drivers.	Europe-based, remote-first, and accepts open applications. It mentions occasional lab or client visits. Tunisia eligibility is unconfirmed. VOLK Consulting & Services
+Wami Software	C/C++, Yocto or Buildroot, and embedded Linux on a solar data logger. Its hardware and telemetry work is close to your BMS background.	Advertised worldwide. The current role asks for 3+ years of embedded Linux development. Djinni
+Collabora	Embedded Linux consulting across bootloaders, kernel, integration and debugging.	Embedded Linux Consultant Engineer and Linux Kernel Consultant both say Remote/Anywhere. jobs.lever.co
+BayLibre	BSPs, kernel drivers, Yocto, plus secure boot and TEE. It overlaps both Enterosoft and 3mdeb.	Lists a remote senior role, prefers an EU time zone, and asks for 5+ years. Tunisia eligibility is unconfirmed. BayLibre
+Igalia, Spain	Upstream Linux kernel engineering across ARM, RISC-V and other platforms.	Advertises work from anywhere. The kernel role looks for subsystem experience and upstream contributions. www.igalia.com
+Konsulko Group, with a Polish engineering center	Embedded Linux, Yocto, U-Boot and upstream kernel work.	Its current kernel and Yocto vacancies are senior and specify US or EU-based candidates.
